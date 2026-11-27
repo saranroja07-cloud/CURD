@@ -1,0 +1,18 @@
+<html>
+<head>
+    <title>webpage</title>
+</head>
+<body>
+    <h1>Saravanan Mani</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label>initialcust</label>
+        <input type="number" name="initialcust" value="{{i}}"><br><br>
+        <label>presentcust</label>
+        <input type="number" name="presentcust" value="{{p}}"><br><br>
+        <input type="submit" value="calculate"><br><br>
+        <label>churn rate</label>
+        <input type="number" value="{{churn}}">
+    </form>
+</body>
+</html>
