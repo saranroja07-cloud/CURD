@@ -24,7 +24,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
     <title>webpage</title>
 </head>
 <body>
-    <h1>SARAVANAN MANI(26018165)</h1>
+    <h1>Saravanan Mani(26018165)</h1>
     <form method="post">
         {% csrf_token %}
         <label>initialcust</label>
